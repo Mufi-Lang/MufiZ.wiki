@@ -9,6 +9,13 @@ var a = 5;
 var b; // same as saying var b = nil; 
 ```
 
+You also have the following assignment operators: 
+
+- `+=` 
+- `-=` 
+- `*=` 
+- `/=` 
+
 # Data Types 
 
 In Mufi Lang we have the following data types: 
